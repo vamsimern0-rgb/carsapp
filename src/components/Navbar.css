@@ -1,0 +1,96 @@
+/* ======================
+   GLOBAL FONT
+   ====================== */
+.MuiAppBar-root,
+.MuiAppBar-root * {
+  font-family: "BBH Bartle", sans-serif;
+  color: #000;
+}
+
+/* ======================
+   NAV BUTTON HOVER
+   ====================== */
+.nav-hitbox {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: background-color 0.25s ease;
+}
+
+.MuiButton-root:hover .nav-hitbox {
+  background-color: rgba(0, 0, 0, 0.06);
+  border-color: #000;
+  animation: border-loop 0.8s linear infinite;
+}
+
+@keyframes border-loop {
+  0% {
+    border-top-color: #000;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    border-left-color: transparent;
+  }
+  25% { border-right-color: #000; }
+  50% { border-bottom-color: #000; }
+  75% { border-left-color: #000; }
+  100% { border-top-color: #000; }
+}
+
+/* ======================
+   SEARCH DROPDOWN
+   ====================== */
+.search-dropdown {
+  position: absolute;
+  top: 38px;
+  left: 0;
+  right: 0;
+  z-index: 2000;
+  border: 1px solid #000;
+  border-radius: 4px;
+  max-height: 240px;
+  overflow-y: auto;
+  background: #fff;
+}
+
+/* ======================
+   DESKTOP SPACING (UNCHANGED)
+   ====================== */
+.MuiToolbar-root {
+  column-gap: 24px;
+}
+
+/* ======================
+   MOBILE RESPONSIVE (MERGED & SAFE)
+   ====================== */
+@media (max-width: 768px) {
+
+  /* Hide ONLY nav text (Home, Cars, FAQs etc.) */
+  .MuiToolbar-root
+    > .d-flex:first-child
+    .nav-hitbox {
+    display: none;
+  }
+
+  /* Keep hamburger icon visible */
+  .MuiToolbar-root
+    > .d-flex:first-child
+    .MuiIconButton-root {
+    display: inline-flex;
+  }
+
+  /* Hide center search bar */
+  .MuiToolbar-root > div:nth-of-type(2) {
+    display: none;
+  }
+
+  /* Compact right side */
+  .MuiToolbar-root > .d-flex:last-child {
+    gap: 8px;
+  }
+
+  /* Stable navbar height */
+  .MuiAppBar-root {
+    min-height: 64px;
+  }
+}
+

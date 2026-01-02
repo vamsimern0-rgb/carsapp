@@ -1,0 +1,108 @@
+.login-container,
+.login-container * {
+  font-family: "BBH Bartle", sans-serif;
+  font-style: normal;
+}
+
+.login-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+}
+
+.login-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+  filter: grayscale(20%) contrast(110%);
+}
+
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0.95),
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0.2)
+  );
+}
+
+.login-box {
+  position: absolute;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 380px;
+  padding: 42px;
+  background: rgba(0, 0, 0, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  z-index: 2;
+}
+
+.login-title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 12px 4px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.login-input:focus {
+  outline: none;
+  border-bottom: 1px solid #00ff9c;
+}
+
+.login-forgot {
+  text-align: right;
+}
+
+.login-forgot a {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+
+.login-forgot a:hover {
+  color: #00ff9c;
+}
+
+.login-btn {
+  margin-top: 12px;
+  padding: 14px;
+  background: #00ff9c;
+  color: #000;
+  border: none;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #ffffff;
+}
